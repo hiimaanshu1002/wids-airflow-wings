@@ -7,7 +7,7 @@ Follow the [study protocol](../PROTOCOL.md): same split, metric, training settin
 ## Rules (so everyone's results can be compared)
 
 - Everything in the [study protocol](../PROTOCOL.md): same data, split, metric, training settings and time budget
-- Your choice and the reason for it go in your midterm submission (see [week 3](week3.md))
+- Your choice and the reason for it go in your midterm submission (see the end of [week 3](week3.ipynb))
 
 ## Watch
 
