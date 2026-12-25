@@ -42,7 +42,7 @@ name, model, params, seed, train_minutes, val_p, val_ux, val_uy, test_p, test_ux
 - `inference_ms`: time for one forward pass of a single sample on the T4
 - `notes`: loss, optimiser, learning rate, batch size, epochs, anything unusual
 
-Add your CSV to the `results` folder by pull request at the end of week 5.
+Upload your CSV to your fork as `results/<your-name>.csv` at the end of week 5.
 
 ## Required models in everyone's table
 
